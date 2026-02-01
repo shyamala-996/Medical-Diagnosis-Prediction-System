@@ -1,0 +1,16 @@
+Patient_ID,Age,Sex,BP (mmHg),Heart_Rate (bpm),Patient_Symptoms,Lab_Results,Glucose (mg/dL),Cholesterol (mg/dL),Imaging_Features,Diagnosis
+P001,45,Male,140/90,88,"Chest pain, fatigue",Abnormal ECG,160,240,Mild artery blockage,Heart Disease
+P002,34,Female,120/80,72,"Headache, dizziness",Normal,95,180,Normal,Healthy
+P003,60,Male,150/95,92,Shortness of breath,Elevated troponin,170,260,Coronary narrowing,Heart Disease
+P004,50,Female,135/85,80,"Fatigue, thirst",High HbA1c,190,210,Normal,Diabetes
+P005,29,Male,118/76,70,"Fever, cough",High WBC,90,170,Lung opacity,Respiratory Infection
+P006,67,Female,160/100,96,Chest pain,Abnormal ECG,155,280,Severe artery blockage,Heart Disease
+P007,41,Male,130/85,78,Frequent urination,Elevated HbA1c,180,220,Normal,Diabetes
+P008,55,Female,145/92,90,"Dizziness, nausea",High LDL,165,250,Mild plaque,Hypertension
+P009,38,Male,125/82,76,Fatigue,Normal,105,195,Normal,Healthy
+P010,62,Female,155/98,94,Chest tightness,Abnormal stress test,175,270,Coronary stenosis,Heart Disease
+P011,47,Male,138/88,84,Headache,High BP markers,115,230,Normal,Hypertension
+P012,33,Female,110/70,68,Weakness,Low iron,85,165,Normal,Anemia
+P013,58,Male,148/94,91,"Short breath, fatigue",Abnormal ECG,168,255,Artery narrowing,Heart Disease
+P014,44,Female,132/86,79,"Thirst, blurred vision",High glucose,185,225,Normal,Diabetes
+P015,70,Male,165/105,99,Severe chest pain,Elevated troponin,190,300,Major blockage,Heart Disease
